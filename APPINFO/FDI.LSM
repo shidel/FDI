@@ -1,0 +1,16 @@
+Begin3
+Title:          FDI Sources
+Version:        1.4.1
+Entered-date:   2026-12-20
+Modified-date:  2026-12-20.0
+Description:    The FreeDOS Installer (FDI) sources.
+Summary:        The FreeDOS Installer (FDI) source files for CD and Flash media.
+Keywords:       dos batch
+Author:         Jerome Shidel <jerome _AT_ shidel.net>
+Maintained-by:  Jerome Shidel <jerome _AT_ shidel.net>
+Primary-site:   https://github.com/shidel/FDI
+Alternate-site:
+Original-site:  http://up.lod.bz/FDI/
+Platforms:      DOS
+Copying-policy: GNU General Public License, Version 1 or later
+end

@@ -4,12 +4,23 @@
     any of the tools used by the installer or any of the programs installed
     by FDI.
 
-## FD 1.3-Final
+## Monthly Interim Build
+
+	Converted directory structure to package format.
+	Bug Fixes.
+	Package list changes.
+
+## 1.4-Final
+
+	Bug fixes.
+	Package list changes.
+
+## 1.3-Final
 
 	Changed install media Boot configuration.
 	Updated package lists and settings.
 
-## FDI 1.3-RC5
+## 1.3-RC5
 
 	Updated FREEDOC readme to reflect changes with the release media.
 	Package List Modifications.
